@@ -1,0 +1,7 @@
+index,src,dest,weight
+1,A,C,1
+2,C,E,2
+3,A,B,3
+4,C,D,4
+5,D,F,8
+total,,,18
